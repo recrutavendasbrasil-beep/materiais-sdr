@@ -29,14 +29,16 @@ function html(i) {
 @font-face{font-family:M;font-weight:900;src:${font(900)}}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1350px;overflow:hidden}
-body{font-family:M,sans-serif;background:#0D2257;position:relative;color:#0D2257}
+body{font-family:M,sans-serif;background:#F5F2EC;position:relative;color:#0D2257}
 .glow{position:absolute;inset:0;background:
-  radial-gradient(900px 760px at 100% 0%, rgba(74,128,230,.55), rgba(40,86,180,.18) 45%, rgba(13,34,87,0) 72%);}
+  radial-gradient(820px 700px at 100% 0%, rgba(150,180,235,.38), rgba(150,180,235,.12) 45%, rgba(245,242,236,0) 72%),
+  linear-gradient(rgba(13,34,87,.045) 1.5px, transparent 1.5px) 0 0/54px 54px,
+  linear-gradient(90deg, rgba(13,34,87,.045) 1.5px, transparent 1.5px) 0 0/54px 54px;}
 .kicker{position:absolute;left:80px;right:80px;top:78px;height:60px;display:flex;align-items:center;gap:22px;
-  color:#fff;font-weight:900;font-size:30px;letter-spacing:.32em}
+  color:#0D2257;font-weight:900;font-size:30px;letter-spacing:.32em}
 .kicker .bar{width:56px;height:6px;border-radius:3px;background:#F47A20;flex:none}
 .card{position:absolute;left:72px;right:72px;top:${n === 1 ? 172 : 120}px;bottom:150px;background:#fff;border-radius:56px;
-  box-shadow:0 40px 90px rgba(0,8,30,.55),0 8px 24px rgba(0,8,30,.35);display:flex;flex-direction:column;padding:64px 68px 0}
+  border:1.5px solid rgba(13,34,87,.07);box-shadow:0 34px 70px rgba(13,34,87,.10),0 6px 18px rgba(13,34,87,.06);display:flex;flex-direction:column;padding:64px 68px 0}
 .head{display:flex;align-items:center;gap:26px;flex:none}
 .av{width:104px;height:104px;border-radius:50%;background:#F47A20;color:#fff;display:flex;align-items:center;justify-content:center;
   font-weight:900;font-size:56px;flex:none}
@@ -53,9 +55,9 @@ body{font-family:M,sans-serif;background:#0D2257;position:relative;color:#0D2257
 .swipe{display:flex;align-items:center;gap:12px;color:#F47A20;font-weight:700}
 .out{position:absolute;left:80px;right:80px;bottom:52px;height:50px;display:flex;align-items:center;justify-content:space-between}
 .brand{color:#F47A20;font-weight:900;font-size:28px;letter-spacing:.2em}
-.num{color:#fff;font-weight:700;font-size:30px;letter-spacing:.06em;display:flex;align-items:center;gap:22px}
+.num{color:#0D2257;font-weight:700;font-size:30px;letter-spacing:.06em;display:flex;align-items:center;gap:22px}
 .dots{display:flex;gap:8px}
-.dots i{display:block;width:22px;height:6px;border-radius:3px;background:rgba(255,255,255,.28)}
+.dots i{display:block;width:22px;height:6px;border-radius:3px;background:rgba(13,34,87,.16)}
 .dots i.on{background:#F47A20;width:40px}
 </style></head><body>
 <div class="glow"></div>
